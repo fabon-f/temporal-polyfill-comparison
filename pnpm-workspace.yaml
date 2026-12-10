@@ -4,10 +4,10 @@ packages:
 catalog:
   '@formatjs/temporal': ^2.0.2
   '@js-temporal/polyfill': ^0.5.1
-  temporal-polyfill: ^1.0.8
-  temporal-polyfill-lite: ^1.0.2
+  temporal-polyfill: ^1.0.9
+  temporal-polyfill-lite: ^1.0.3
   typescript: 7.0.2
-  vite: ^8.4.0
+  vite: ^8.4.2
 
 minimumReleaseAgeExclude:
   - temporal-polyfill-lite
