@@ -5,12 +5,12 @@
 |                                              |    minify |     gzip |    brotli |     zstd |
 |----------------------------------------------|-----------|----------|-----------|----------|
 | no polyfill                                  |   0.00 kB |  0.00 kB |   0.00 kB |  0.00 kB |
-| `temporal-polyfill-lite`                     |  50.72 kB | 17.73 kB |  15.70 kB | 18.41 kB |
-| `temporal-polyfill`                          |  57.58 kB | 19.31 kB |  17.37 kB | 20.24 kB |
-| `temporal-polyfill-lite`<br>(calendars-full) |  61.50 kB | 21.88 kB |  19.29 kB | 22.70 kB |
-| `temporal-polyfill` (full)                   |  67.11 kB | 23.15 kB |  20.74 kB | 24.30 kB |
-| `@js-temporal/polyfill`                      | 159.71 kB | 45.44 kB |  39.37 kB | 47.28 kB |
-| `@formatjs/temporal`                         | 229.63 kB | 71.28 kB |  49.98 kB | 61.63 kB |
+| `temporal-polyfill-lite`                     |  50.60 kB | 17.67 kB |  15.67 kB | 18.31 kB |
+| `temporal-polyfill`                          |  57.18 kB | 19.13 kB |  17.23 kB | 20.05 kB |
+| `temporal-polyfill-lite`<br>(calendars-full) |  61.37 kB | 21.79 kB |  19.24 kB | 22.62 kB |
+| `temporal-polyfill` (full)                   |  66.73 kB | 22.93 kB |  20.53 kB | 24.05 kB |
+| `@js-temporal/polyfill`                      | 159.58 kB | 45.22 kB |  39.13 kB | 47.04 kB |
+| `@formatjs/temporal`                         | 228.58 kB | 70.79 kB |  49.75 kB | 61.39 kB |
 
 note:
 
