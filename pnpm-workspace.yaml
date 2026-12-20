@@ -2,11 +2,11 @@ packages:
   - examples/*
 
 catalog:
-  '@formatjs/temporal': ^2.0.2
+  '@formatjs/temporal': ^2.0.4
   '@js-temporal/polyfill': ^0.5.1
   temporal-polyfill: ^1.0.9
   temporal-polyfill-lite: ^1.0.3
-  typescript: 7.0.2
+  typescript: 7.1.2
   vite: ^8.4.4
 
 minimumReleaseAgeExclude:
